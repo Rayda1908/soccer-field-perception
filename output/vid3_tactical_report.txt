@@ -1,0 +1,13 @@
+Based on the tactical frame and telemetry data provided, here is the professional analyst breakdown:
+
+### 1. Defensive Organization & Shape
+* **Defensive Structure (Red/Team 0):** The defending team is operating in an emergency low block inside their penalty box and six-yard area, heavily compressed horizontally and vertically to close down cutbacks and shooting lanes. They have 7 players clustered tightly in the central zone (`team_0_avg_x: 92.28`).
+* **Attacking Structure (White/Blue/Team 1):** Team 1 maintains width with supporting runners (`team_1_avg_x: 109.8`), flooding the box centrally with late runs and drawing markers. 
+
+### 2. Space & Overload Analysis
+* **Numerical Situation:** Inside the penalty area, Team 0 holds a numerical advantage in terms of sheer bodies, but Team 1 has dynamic runners arriving from deep with momentum.
+* **Vulnerable Zones:** The cutback zone outside the six-yard box and the back post space are heavily exposed. Team 0’s extreme central compactness leaves potential second-ball zones open on the periphery of the box.
+
+### 3. Key Tactical Recommendation
+* **For Defending Team (Team 0):** Maintain discipline, block passing lanes rather than lunging into tackles inside the box, and ensure the goalkeeper (`T1 #261`) commands his area while defenders aggressively clear first contact.
+* **For Attacking Team (Team 1):** Exploit the compact central block by utilizing rapid cutbacks or lofted balls to the back post where defenders are flat-footed and ball-watching.

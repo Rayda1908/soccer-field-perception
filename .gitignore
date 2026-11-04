@@ -1,0 +1,21 @@
+# Virtual environment & Python cache
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+
+# Large binaries & model weights
+models/*.pt
+models/*.onnx
+
+# Raw match videos & generated output videos
+data/*.mp4
+data/*.avi
+output/*.mp4
+output/*.avi
+
+# Keep output images/reports for showcase in README
+!output/*.jpg
+!output/*.png
+!output/*.txt
