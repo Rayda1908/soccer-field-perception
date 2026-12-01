@@ -27,7 +27,7 @@ An end-to-end computer vision and AI analytics pipeline designed to extract tact
 ## Quickstart
 ```bash
 # Clone repository
-git clone [https://github.com/Rayda1908/soccer-field-perception.git](https://github.com/Rayda1908/soccer-field-perception.git)
+git clone https://github.com/Rayda1908/soccer-field-perception.git
 cd soccer-field-perception
 
 # Install dependencies
